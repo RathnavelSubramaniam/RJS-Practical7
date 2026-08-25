@@ -1,16 +1,21 @@
-// TODO 1:
-// Create a React element using React.createElement()
-// Tag name: h1
-// Text: Welcome to React
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome to React</title>
 
-const element = _______________________________;
+    <!-- React CDN -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+   <!-- include the required cdn link here-->
+</head>
 
-// TODO 2:
-// Create the React root
+<body>
+    <div id="root"></div>
+    <h1>Welcome to React</h1>
+<!-- Intialize the root tag -->
 
-const root = _______________________________;
+<!-- link your index.js here -->
+<script src="index.js"></script>
 
-// TODO 3:
-// Render the element
-
-_______________________________;
+</body>
+</html>
